@@ -8,7 +8,7 @@ const outputDir = path.join(rootDir, 'docs');
 
 const requiredFiles = ['index.js', 'styles.css'];
 const optionalFiles = ['404.html', 'favicon.ico', 'robots.txt', 'sitemap.xml', 'manifest.webmanifest', 'CNAME', '_headers'];
-const optionalDirectories = ['assets', 'images', 'fonts', 'public', 'js', '.well-known', 'api-docs'];
+const optionalDirectories = ['assets', 'images', 'fonts', 'public', 'js', '.well-known', 'api-docs', 'specs'];
 
 // CV pages moved to cv/. Each language variant is served one directory deep so
 // that the pages' relative links (../assets, ../en/cv, ../fr/cv, cv.css) resolve

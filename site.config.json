@@ -57,7 +57,8 @@
     "/cv/",
     "/en/cv",
     "/fr/cv",
-    "/api-docs/"
+    "/api-docs/",
+    "/specs/"
   ],
   "robots": {
     "allow": [
@@ -69,7 +70,8 @@
       "/js/",
       "/api/",
       "/api-docs/",
-      "/.well-known/"
+      "/.well-known/",
+      "/specs/"
     ],
     "disallow": [
       "/.git/",
